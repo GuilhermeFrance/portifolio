@@ -11,7 +11,7 @@
         <div> <span class="text">
             <span class="subtitle">Olá, eu sou</span>
             Desenvolvedor Web FullStack,
-              <span class="subtitle">me chamo <span style="color: #f86d00;">Guilherme France</span>, seja bem-vindo(a) ao meu portfólio.</span>
+              <span class="subtitle">me chamo <span style="color: #f86d00; font-weight: 500;">Guilherme France</span>, seja bem-vindo(a) ao meu portfólio.</span>
              </span class="text">
            
             </div>
@@ -59,6 +59,6 @@
     font-size: 20px;
     color: white;
     font-family: 'Inter', sans-serif;
-    font-weight: 300;
+    font-weight: 200;
 }
 </style>
